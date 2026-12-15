@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- SEO: edite título, descrição e URL -->
+<title>Wedla Ferreira | Estudante de Direito e Assistente Jurídica</title>
+<meta name="description" content="Portfólio de Wedla Ferreira, estudante de Direito e assistente jurídica com vivência em Direito da Saúde.">
+<meta name="author" content="Wedla Ferreira">
+<meta property="og:title" content="Wedla Ferreira | Estudante de Direito">
+<meta property="og:description" content="Construindo minha trajetória no Direito com dedicação, conhecimento e propósito.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='50' fill='%23704653'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --rosa:#EBCBD3; --rosa-suave:#F8E9EC; --branco:#FFFFFF;
+  --ouro:#C5A16D; --vinho:#704653; --off:#F9F4F1;
+  --texto:#4a3038; --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Jost","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);font-weight:300;color:var(--texto);background:var(--off);line-height:1.75;font-size:1.0625rem;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--vinho);line-height:1.15}
+h2{font-size:clamp(2rem,4vw,2.9rem);margin-bottom:1rem}
+h3{font-size:1.45rem}
+:focus-visible{outline:2px solid var(--ouro);outline-offset:3px;border-radius:4px}
+
+.skip{position:absolute;left:-999px;top:8px;background:var(--vinho);color:#fff;padding:.5rem 1rem;z-index:100}
+.skip:focus{left:8px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+section{padding:clamp(4.5rem,9vw,8rem) 0}
+.lead{max-width:60ch}
+.filete{display:block;width:56px;height:1px;background:var(--ouro);margin:0 0 1.6rem}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(249,244,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(197,161,109,.35)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:var(--serif);font-size:1.5rem;font-weight:600;color:var(--vinho);text-decoration:none}
+.menu{display:flex;gap:2.2rem;list-style:none}
+.menu a{text-decoration:none;font-size:.95rem;position:relative;padding:.25rem 0}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--ouro);transition:width .3s}
+.menu a:hover::after,.menu a[aria-current="true"]::after{width:100%}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:var(--vinho)}
+
+.burger span{display:block;width:24px;height:1.5px;background:currentColor;margin:6px auto;transition:.3s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+
+/* Hero */
+.hero{padding-top:clamp(3rem,6vw,5.5rem);background:linear-gradient(160deg,var(--rosa-suave) 0%,var(--off) 60%)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.cargo{color:var(--ouro);font-weight:500;letter-spacing:.04em;margin-bottom:1rem}
+.hero h1{font-size:clamp(2.8rem,6.5vw,5rem);margin-bottom:1.2rem}
+.frase{font-family:var(--serif);font-style:italic;font-size:clamp(1.35rem,2.4vw,1.75rem);color:var(--vinho);max-width:30ch;margin-bottom:1.2rem}
+.hero p.intro{max-width:50ch;margin-bottom:2rem}
+.btn{display:inline-block;padding:.95rem 2.1rem;border-radius:999px;background:var(--vinho);color:#fff;text-decoration:none;font-weight:400;border:1px solid var(--vinho);transition:background .3s,color .3s,transform .3s}
+.btn:hover{background:transparent;color:var(--vinho);transform:translateY(-2px)}
+.btn.ouro{background:transparent;color:var(--vinho);border-color:var(--ouro)}
+.btn.ouro:hover{background:var(--ouro);color:#fff}
+
+.arco{position:relative;width:min(100%,420px);margin-inline:auto;aspect-ratio:3/4}
+.arco::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--ouro);border-radius:999px 999px 18px 18px}
+.arco figure{position:absolute;inset:0;border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--rosa);box-shadow:0 24px 50px -24px rgba(112,70,83,.45)}
+.arco img{width:100%;height:100%;object-fit:cover}
+.arco .inicial{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:7rem;color:var(--vinho);opacity:.55}
+
+/* Sobre */
+.sobre .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.sobre .foto{aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:var(--rosa);position:relative;box-shadow:0 20px 44px -26px rgba(112,70,83,.4)}
+.sobre .foto img{width:100%;height:100%;object-fit:cover}
+.sobre .foto .inicial{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:6rem;color:var(--vinho);opacity:.55}
+.sobre p+p{margin-top:1rem}
+.metas{margin-top:2rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.card{background:var(--branco);border:1px solid rgba(197,161,109,.45);border-radius:14px;padding:1.4rem 1.5rem;box-shadow:0 10px 30px -22px rgba(112,70,83,.5);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-3px);box-shadow:0 16px 34px -20px rgba(112,70,83,.55)}
+.card h3{font-size:1.25rem;margin-bottom:.4rem}
+
+.card p{font-size:.97rem}
+
+/* Linha do tempo */
+.fundo-branco{background:var(--branco)}
+.timeline{list-style:none;position:relative;margin-top:2.5rem;padding-left:2rem;max-width:760px}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:1px;background:var(--ouro)}
+.timeline li{position:relative;padding-bottom:2.2rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:calc(-2rem + 0px);top:.55rem;width:11px;height:11px;border-radius:50%;background:var(--off);border:1.5px solid var(--ouro)}
+.timeline li.atual::before{background:var(--ouro)}
+.periodo{color:var(--ouro);font-weight:500;font-size:.95rem}
+.timeline h3{margin:.15rem 0}
+.local{font-size:.97rem;color:var(--vinho);opacity:.85;margin-bottom:.5rem}
+
+/* Interesses */
+.interesses{background:var(--rosa-suave)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.3rem;margin-top:2.5rem}
+.card svg{width:34px;height:34px;stroke:var(--ouro);fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;margin-bottom:1rem}
+
+/* Contato */
+.contato .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem)}
+.links{display:flex;flex-direction:column;gap:.9rem;margin-top:1.8rem;align-items:flex-start}
+form{background:var(--branco);border:1px solid rgba(197,161,109,.45);border-radius:18px;padding:clamp(1.4rem,3vw,2.2rem);box-shadow:0 18px 40px -28px rgba(112,70,83,.5)}
+label{display:block;font-size:.92rem;margin-bottom:.35rem;color:var(--vinho);font-weight:400}
+input,textarea{width:100%;font:inherit;padding:.8rem 1rem;border:1px solid var(--rosa);border-radius:10px;background:var(--off);color:var(--texto);margin-bottom:1.1rem;transition:border-color .3s}
+input:focus,textarea:focus{border-color:var(--ouro);outline:none}
+textarea{min-height:130px;resize:vertical}
+form .btn{cursor:pointer;font:inherit;font-weight:400}
+
+/* Footer */
+footer{background:var(--vinho);color:var(--rosa-suave);padding:3rem 0 2rem;text-align:center}
+footer .nome{font-family:var(--serif);font-size:1.7rem;color:#fff}
+
+footer .papel{color:var(--ouro);margin-bottom:1.2rem}
+footer .redes{display:flex;gap:1.6rem;justify-content:center;margin-bottom:1.6rem;list-style:none}
+footer a{text-decoration:none;border-bottom:1px solid rgba(197,161,109,.6)}
+footer small{display:block;font-size:.85rem;opacity:.8;border-top:1px solid rgba(197,161,109,.3);padding-top:1.2rem;max-width:640px;margin-inline:auto}
+
+/* Movimento */
+@media (prefers-reduced-motion:no-preference){
+  .hero .wrap>*{animation:entra .9s ease both}
+  .hero .wrap>*:last-child{animation-delay:.2s}
+  .rev{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+  .rev.on{opacity:1;transform:none}
+}
+@keyframes entra{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+@media (max-width:860px){
+  .burger{display:block}
+
+  .menu{position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--off);border-bottom:1px solid rgba(197,161,109,.35);max-height:0;overflow:hidden;transition:max-height .4s}
+  .menu.aberto{max-height:360px}
+  .menu a{display:block;padding:1rem 1.5rem}
+  .hero .wrap,.sobre .wrap,.contato .wrap{grid-template-columns:1fr}
+  .hero .arco{order:-1;width:min(78%,320px)}
+  .sobre .foto{max-width:340px}
+  .metas{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+<header>
+  <div class="wrap nav">
+    <a href="#inicio" class="logo" data-bind="marca">Wedla Ferreira</a>
+
+    <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav aria-label="Principal">
+      <ul class="menu" id="menu">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre mim</a></li>
+        <li><a href="#experiencia">Experiência</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" id="inicio">
+  <div class="wrap">
+
+    <div>
+      <p class="cargo">Estudante de Direito | Assistente Jurídica</p>
+      <h1 data-bind="nome">Wedla Ferreira</h1>
+      <p class="frase">Construindo minha trajetória no Direito com dedicação, conhecimento e propósito.</p>
+      <p class="intro" data-bind="apresentacao">Estudante de Direito com vivência prática em um escritório especializado em Direito da Saúde. Busco aliar o estudo teórico à rotina jurídica, com organização, atenção aos detalhes e respeito às pessoas.</p>
+      <a class="btn" href="#sobre">Conheça minha trajetória</a>
+    </div>
+    <div class="arco">
+      <figure>
+        <span class="inicial" aria-hidden="true" data-bind="inicial">N</span>
+        <img data-foto alt="" hidden>
+      </figure>
+    </div>
+  </div>
+</section>
+
+
+<section class="sobre" id="sobre">
+  <div class="wrap">
+    <div class="foto rev">
+      <span class="inicial" aria-hidden="true" data-bind="inicial">N</span>
+      <img data-foto alt="wedlaseria.jpeg" hidden>
+    </div>
+    <div class="rev">
+      <span class="filete"></span>
+      <h2>Sobre mim</h2>
+      <div class="lead" data-bind="bio">
+        <p>Minha trajetória é marcada pela busca constante por conhecimento, crescimento e transformação. Desde cedo, desenvolvi interesse por compreender a sociedade, os direitos das pessoas e a importância da justiça. Foi esse desejo de contribuir para uma sociedade mais justa que despertou minha paixão pelo Direito. Hoje, sou movida pelo propósito de continuar aprendendo, ampliar meus conhecimentos e construir uma carreira pautada na ética, responsabilidade e compromisso com as pessoas.</p>
+        <p>A experiência no escritório, aliada aos estudos na faculdade, tem sido fundamental para minha formação profissional. Enquanto a graduação proporciona a base teórica e o conhecimento jurídico, a rotina no ambiente jurídico permite vivenciar, na prática, os desafios da profissão, desenvolver habilidades e compreender a importância de cada detalhe no atendimento e na defesa dos direitos. Essa conexão entre teoria e prática fortalece meu aprendizado e aumenta minha motivação para crescer na área do Direito.</p>
+      </div>
+      <div class="metas">
+        <div class="card"><h3>Interesses</h3><p data-bind="interesses">Direito da Saúde, acesso à justiça e atendimento humanizado.</p></div>
+        <div class="card"><h3>Objetivos</h3><p data-bind="objetivos">Concluir a graduação e seguir se aprofundando na área da saúde.</p></div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fundo-branco" id="experiencia">
+  <div class="wrap rev">
+    <span class="filete"></span>
+    <h2>Experiência profissional</h2>
+    <p class="lead">Minha vivência na prática jurídica, em escritório especializado em Direito da Saúde.</p>
+    <ol class="timeline" id="linha-tempo"></ol>
+  </div>
+</section>
+
+<section id="formacao">
+  <div class="wrap rev">
+
+    <span class="filete"></span>
+    <h2>Formação acadêmica</h2>
+    <ol class="timeline" id="linha-formacao"></ol>
+  </div>
+</section>
+
+<section class="interesses" id="interesses">
+  <div class="wrap rev">
+    <span class="filete"></span>
+    <h2>Áreas de interesse</h2>
+    <div class="grid" id="grade-interesses"></div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap rev">
+
+    <div>
+      <span class="filete"></span>
+      <h2>Vamos conversar</h2>
+      <p class="lead">Para trocar ideias, falar de oportunidades ou conhecer melhor minha trajetória, escolha o canal que preferir.</p>
+      <div class="links">
+        <a class="btn" id="lk-whats" target="_blank" rel="noopener">Conversar no WhatsApp</a>
+        <a class="btn ouro" id="lk-linkedin" target="_blank" rel="noopener">Ver LinkedIn</a>
+        <a class="btn ouro" id="lk-email">Enviar e-mail</a>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <label for="f-nome">Nome</label>
+      <input id="f-nome" name="nome" autocomplete="name" required>
+      <label for="f-email">E-mail</label>
+      <input id="f-email" name="email" type="email" autocomplete="email" required>
+      <label for="f-msg">Mensagem</label>
+
+      <textarea id="f-msg" name="mensagem" required></textarea>
+      <button class="btn" type="submit">Enviar mensagem</button>
+      <p id="f-status" role="status" style="margin-top:.9rem;font-size:.95rem"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="nome" data-bind="nome">Wedla Ferreira</p>
+    <p class="papel">Estudante de Direito</p>
+    <ul class="redes">
+      <li><a id="ft-linkedin" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a id="ft-whats" target="_blank" rel="noopener">WhatsApp</a></li>
+      <li><a id="ft-email">E-mail</a></li>
+
+    </ul>
+    <small>Portfólio pessoal. Este site apresenta exclusivamente a trajetória individual de <span data-bind="nome">Wedla Ferreira</span> e não representa institucionalmente nenhum escritório. &copy; <span id="ano"></span> Todos os direitos reservados.</small>
+  </div>
+</footer>
+
+<script>
+/* ===== PERSONALIZE AQUI ===== */
+const CONFIG = {
+  marca: "Wedla Ferreira",
+  nome: "Wedla Ferreira",
+  foto: "wedla.jpeg",      // ex.: "foto.jpg" (deixe vazio para mostrar a inicial)
+  fotoAlt: "Retrato profissional de Wedla Ferreira",
+  whatsapp: "55+ 81 8849-1606",    // código do país + DDD + número, só dígitos
+  linkedin: "https://www.linkedin.com/in/seu-perfil",
+  email: "wedla.fcosta@gmail.com",
+
+  experiencia: [
+    { periodo: "2026 – atualmente", cargo: "Assistente Jurídica", local: "Escritório especializado em Direito da Saúde",
+      texto: "Atuo em atividades jurídicas que envolvem a realização de diligências em fóruns e tribunais, despachos e acompanhamento processual, buscando impulsionar os processos e solicitar sua conclusão para apreciação judicial. Também realizo protocolos de processos e documentos, elaboro peças jurídicas simples, acompanho custas processuais e presto atendimento e suporte aos clientes.", atual: true }
+  ],
+  formacao: [
+    { periodo: "2023.1 – 2027.2", cargo: "Graduação em Direito", local: "UNICAP – Universidade Católica de Pernambuco",
+      texto: "9º período", atual: true },
+    { periodo: "2022 a 2023", cargo: "Curso Técnico em Segurança do Trabalho", local: "Escola Técnica Estadual Alcides do Nascimento Lins", texto: "" }
+  ],
+  interesses: [
+    { titulo: "Direito da Saúde", texto: "Acesso a tratamentos, relações com planos de saúde e garantia do direito à saúde.", icone: "saude" },
+    { titulo: "Direito da Família", texto: "Interesse nas questões jurídicas que envolvem relações familiares, guarda, pensão alimentícia, divórcio e proteção dos direitos familiares.", icone: "livro" },
+    { titulo: "Direito do Trabalho", texto: " Interesse nas relações entre empregados e empregadores, com atenção aos direitos trabalhistas e às garantias previstas em lei.", icone: "balanca" },
+    { titulo: "Direito Previdenciário", texto: "Questões relacionadas aos benefícios previdenciários, aposentadorias, pensões e direitos dos segurados.", icone: "estrela" }
+  ]
+};
+
+/* ============================ */
+
+const ICONES = {
+  saude:'<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27S4 20 4 12.5A6.5 6.5 0 0 1 16 9a6.5 6.5 0 0 1 12 3.5C28 20 16 27 16 27Z"/><path d="M9 15h4l2-3 3 6 2-3h3"/></svg>',
+  livro:'<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 6h8a3 3 0 0 1 3 3v17a3 3 0 0 0-3-3H5Z"/><path d="M27 6h-8a3 3 0 0 0-3 3v17a3 3 0 0 1 3-3h8Z"/></svg>',
+  balanca:'<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5v21M9 26h14M6 9h20"/><path d="M6 9l-4 9a4 4 0 0 0 8 0Z"/><path d="M26 9l-4 9a4 4 0 0 0 8 0Z"/></svg>',
+  estrela:'<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4l3.6 8 8.4.8-6.3 5.7 1.9 8.5L16 22.6 8.4 27l1.9-8.5L4 12.8l8.4-.8Z"/></svg>'
+};
+const $ = s => document.querySelector(s);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+// Textos simples
+document.querySelectorAll('[data-bind="nome"]').forEach(e => e.textContent = CONFIG.nome);
+document.querySelectorAll('[data-bind="inicial"]').forEach(e => e.textContent = CONFIG.inicial);
+$('[data-bind="marca"]').textContent = CONFIG.marca;
+
+
+// Foto
+if (CONFIG.foto) document.querySelectorAll('[data-foto]').forEach(img => {
+  img.src = CONFIG.foto; img.alt = CONFIG.fotoAlt; img.hidden = false; img.loading = 'lazy';
+  img.previousElementSibling && (img.previousElementSibling.hidden = true);
+});
+
+// Linhas do tempo
+const linha = lista => lista.map(i => `<li class="${i.atual ? 'atual' : ''}"><span class="periodo">${esc(i.periodo)}</span><h3>${esc(i.cargo)}</h3><p class="local">${esc(i.local)}</p><p>${esc(i.texto)}</p></li>`).join('');
+$('#linha-tempo').innerHTML = linha(CONFIG.experiencia);
+$('#linha-formacao').innerHTML = linha(CONFIG.formacao);
+
+// Interesses
+$('#grade-interesses').innerHTML = CONFIG.interesses.map(i => `<article class="card">${ICONES[i.icone] || ICONES.estrela}<h3>${esc(i.titulo)}</h3><p>${esc(i.texto)}</p></article>`).join('');
+
+// Contatos
+const wa = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent('Olá! Vi seu portfólio e gostaria de conversar.')}`;
+
+const mail = `mailto:${CONFIG.email}`;
+$('#lk-whats').href = $('#ft-whats').href = wa;
+$('#lk-linkedin').href = $('#ft-linkedin').href = CONFIG.linkedin;
+$('#lk-email').href = $('#ft-email').href = mail;
+$('#ano').textContent = new Date().getFullYear();
+
+// Formulário: abre o e-mail do visitante já preenchido (funciona sem servidor)
+$('#form').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, st = $('#f-status');
+  if (!f.nome.value.trim() || !f.email.validity.valid || !f.mensagem.value.trim()) {
+    st.textContent = 'Preencha nome, um e-mail válido e a mensagem para enviar.'; return;
+  }
+  const corpo = `${f.mensagem.value}\n\n${f.nome.value} (${f.email.value})`;
+  location.href = `${mail}?subject=${encodeURIComponent('Contato pelo portfólio')}&body=${encodeURIComponent(corpo)}`;
+  st.textContent = 'Seu aplicativo de e-mail foi aberto com a mensagem pronta.';
+
+});
+
+// Menu mobile
+const b = $('.burger'), m = $('#menu');
+b.addEventListener('click', () => { const o = m.classList.toggle('aberto'); b.setAttribute('aria-expanded', o); });
+m.addEventListener('click', e => { if (e.target.tagName === 'A') { m.classList.remove('aberto'); b.setAttribute('aria-expanded', false); } });
+
+// Revelação suave e item de menu ativo
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('on'); io.unobserve(x.target); } }), { threshold: .12 });
+document.querySelectorAll('.rev').forEach(el => io.observe(el));
+const links = [...document.querySelectorAll('.menu a')];
+const so = new IntersectionObserver(es => es.forEach(x => {
+  if (x.isIntersecting) links.forEach(a => a.setAttribute('aria-current', a.hash === '#' + x.target.id ? 'true' : 'false'));
+}), { rootMargin: '-45% 0px -50% 0px' });
+document.querySelectorAll('main section[id]').forEach(s => so.observe(s));
+</script>
+
+</body>
+</html>
